@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cremoladas con Licor</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --primary:#e63946;
+      --secondary:#f1faee;
+      --dark:#1d3557;
+      --accent:#ffbe0b;
+    }
+    *{box-sizing:border-box;margin:0;padding:0;font-family:'Poppins',sans-serif;}
+    body{background:#0f0f14;color:#fff;}
+    header{min-height:100vh;background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('https://images.unsplash.com/photo-1541976076758-347942db1975');background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;}
+    header h1{font-size:3rem;color:var(--accent);}
+    header p{margin:15px 0;font-size:1.2rem;}
+    .btn{display:inline-block;padding:12px 25px;border-radius:30px;background:var(--primary);color:#fff;text-decoration:none;font-weight:500;transition:.3s;}
+    .btn:hover{transform:scale(1.05);background:#ff4d5a;}
+    section{padding:70px 10%;}
+    h2{text-align:center;font-size:2.2rem;margin-bottom:40px;color:var(--accent);}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px;}
+    .card{background:rgba(255,255,255,.08);backdrop-filter:blur(6px);border-radius:20px;padding:20px;text-align:center;transition:.3s;}
+    .card:hover{transform:translateY(-10px);}
+    .card img{width:100%;border-radius:15px;height:180px;object-fit:cover;}
+    .card h3{margin:15px 0 5px;}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;}
+    .about img{width:100%;border-radius:20px;}
+    .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;text-align:center;}
+    .step{background:rgba(255,255,255,.08);padding:25px;border-radius:20px;}
+    footer{background:#000;padding:30px;text-align:center;font-size:.9rem;}
+    .warning{margin-top:15px;color:#ff6b6b;font-weight:500;}
+    @media(max-width:768px){.about{grid-template-columns:1fr;} header h1{font-size:2.2rem;}}
+  </style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>Cremoladas con Licor</h1>
+    <p>Refresca tu noche con sabores intensos y fruta real 🍹</p>
+    <a href="#menu" class="btn">Ver Sabores</a>
+  </div>
+</header>
+
+<section id="menu">
+  <h2>Sabores</h2>
+  <div class="cards">
+    <div class="card">
+      <img src="" alt="Fresa">
+      <h3>Fresa + Ron</h3>
+      <p>Dulce y potente</p>
+      <p>S/ 00</p>
+    </div>
+    <div class="card">
+      <img src="" alt="Mango">
+      <h3>Mango + Vodka</h3>
+      <p>Refrescante</p>
+      <p>S/ 00</p>
+    </div>
+    <div class="card">
+      <img src="" alt="Maracuya">
+      <h3>Maracuyá + Pisco</h3>
+      <p>Ácido perfecto</p>
+      <p>S/ 00</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Sobre Nosotros</h2>
+  <div class="about">
+    <p>Somos un emprendimiento que combina fruta natural con licores de calidad para crear cremoladas únicas, pensadas para adultos que buscan algo distinto para las noches de fiestas.</p>
+    <img src="" alt="Proceso">
+  </div>
+</section>
+
+<section>
+  <h2>¿Cómo Pedir?</h2>
+  <div class="steps">
+    <div class="step">1️⃣ Elige tu sabor</div>
+    <div class="step">2️⃣ Escríbenos por WhatsApp</div>
+    <div class="step">3️⃣ Disfruta tu cremolada</div>
+  </div>
+  <div style="text-align:center;margin-top:30px;">
+    <a class="btn" href="https://wa.me/51942664177">Pedir por WhatsApp</a>
+  </div>
+</section>
+
+<footer>
+  <p>Reservaciones para fiestas</p>
+  <p class="warning">⚠️ Venta exclusiva para mayores de 18 años. Consumo responsable.</p>
+</footer>
+
+</body>
+</html>
